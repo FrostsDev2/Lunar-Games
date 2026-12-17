@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>Launcher</title></head>
+<body>
+<button id="go" style="font-size:24px;padding:20px;margin:40px">Open Home Media Server</button>
+<script>
+document.getElementById('go').onclick = function () {
+  var w = window.open('about:blank', '_blank');
+  if (!w) { alert('Please allow pop-ups for this site.'); return; }
+  w.document.write('<!DOCTYPE html><html><head><title>Home Media Server</title><style>*{margin:0;padding:0;overflow:hidden}html,body,iframe{width:100%;height:100%;border:none}</style></head><body><iframe src="https://home-media-server.tailc7ece5.ts.net/web/#/home" allow="fullscreen; autoplay" allowfullscreen></iframe></body></html>');
+  w.document.close();
+};
+</script>
+</body>
+</html>
